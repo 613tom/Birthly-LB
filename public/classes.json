@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T18:55:10.803Z",
+  "generatedAt": "2026-11-29T17:47:51.283Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-01T18:55:10.803Z",
+  "horizon": "2027-04-02T17:47:51.283Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -871,13 +871,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/newborn-care-scaled.jpeg",
       "bookingLink": null,
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Erika Perez",
-          "sessions": [
-            "2026-11-29T17:00:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Puri Carvajal",
