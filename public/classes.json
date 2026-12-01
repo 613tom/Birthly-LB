@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T08:15:44.033Z",
+  "generatedAt": "2026-12-01T10:52:55.472Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-03T08:15:44.033Z",
+  "horizon": "2027-04-04T10:52:55.472Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -281,13 +281,6 @@
       "offerings": [
         {
           "incomplete": false,
-          "instructor": "Alex Strouse",
-          "sessions": [
-            "2026-11-30T23:30:00.000Z"
-          ]
-        },
-        {
-          "incomplete": false,
           "instructor": "Meagan Curry",
           "sessions": [
             "2026-12-04T23:30:00.000Z"
@@ -412,13 +405,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/newborn-care-scaled.jpeg",
       "bookingLink": "https://mybirthly.vhx.tv/checkout/newborn-care-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Cali Judson",
-          "sessions": [
-            "2026-12-01T02:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Jenny Selig",
@@ -566,13 +552,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/PMH.webp",
       "bookingLink": "https://mybirthly.vhx.tv/checkout/perinatal-mental-health-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Gabrielle Hathaway",
-          "sessions": [
-            "2026-11-30T23:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Gabrielle Hathaway",
