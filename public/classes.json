@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T10:52:55.472Z",
+  "generatedAt": "2026-12-02T08:59:15.226Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-04T10:52:55.472Z",
+  "horizon": "2027-04-05T08:59:15.226Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -136,18 +136,18 @@
         },
         {
           "incomplete": false,
-          "instructor": "Cali Judson",
+          "instructor": "Samantha Kauffman",
           "sessions": [
-            "2027-01-14T02:30:00.000Z",
-            "2027-01-15T02:30:00.000Z"
+            "2027-01-11T23:30:00.000Z",
+            "2027-01-12T23:30:00.000Z"
           ]
         },
         {
           "incomplete": false,
-          "instructor": "Samantha Kauffman",
+          "instructor": "Cali Judson",
           "sessions": [
-            "2027-01-20T23:30:00.000Z",
-            "2027-01-21T23:30:00.000Z"
+            "2027-01-14T02:30:00.000Z",
+            "2027-01-15T02:30:00.000Z"
           ]
         },
         {
@@ -234,21 +234,14 @@
           "incomplete": false,
           "instructor": "Leigh Kader",
           "sessions": [
-            "2027-01-09T16:00:00.000Z"
+            "2027-01-14T02:30:00.000Z"
           ]
         },
         {
           "incomplete": false,
           "instructor": "Leigh Kader",
           "sessions": [
-            "2027-01-12T23:30:00.000Z"
-          ]
-        },
-        {
-          "incomplete": false,
-          "instructor": "Leigh Kader",
-          "sessions": [
-            "2027-01-22T02:30:00.000Z"
+            "2027-01-21T23:30:00.000Z"
           ]
         },
         {
@@ -262,7 +255,7 @@
           "incomplete": false,
           "instructor": "Leigh Kader",
           "sessions": [
-            "2027-01-31T21:00:00.000Z"
+            "2027-01-31T16:00:00.000Z"
           ]
         }
       ]
@@ -344,16 +337,16 @@
         },
         {
           "incomplete": false,
-          "instructor": "Meagan Curry",
+          "instructor": "Samantha Kauffman",
           "sessions": [
-            "2027-01-08T23:30:00.000Z"
+            "2027-01-06T23:30:00.000Z"
           ]
         },
         {
           "incomplete": false,
-          "instructor": "Samantha Kauffman",
+          "instructor": "Meagan Curry",
           "sessions": [
-            "2027-01-11T23:30:00.000Z"
+            "2027-01-08T23:30:00.000Z"
           ]
         },
         {
@@ -591,7 +584,7 @@
           "incomplete": false,
           "instructor": "Gabrielle Hathaway",
           "sessions": [
-            "2027-01-11T23:30:00.000Z"
+            "2027-01-12T23:30:00.000Z"
           ]
         },
         {
@@ -622,13 +615,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/image-14.jpg",
       "bookingLink": "https://mybirthly.vhx.tv/checkout/live-classes-prenatal-yoga/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Jen Stewart",
-          "sessions": [
-            "2026-12-02T01:00:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Jen Stewart",
@@ -669,13 +655,6 @@
           "instructor": "Jen Stewart",
           "sessions": [
             "2026-12-23T01:00:00.000Z"
-          ]
-        },
-        {
-          "incomplete": false,
-          "instructor": "Jen Stewart",
-          "sessions": [
-            "2026-12-30T01:00:00.000Z"
           ]
         },
         {
@@ -833,7 +812,7 @@
           "incomplete": false,
           "instructor": "Paula Rosello",
           "sessions": [
-            "2027-01-30T18:00:00.000Z"
+            "2027-01-23T18:00:00.000Z"
           ]
         }
       ]
@@ -880,16 +859,16 @@
         },
         {
           "incomplete": false,
-          "instructor": "Puri Carvajal",
+          "instructor": "Erika Perez",
           "sessions": [
-            "2027-01-07T23:30:00.000Z"
+            "2027-01-03T17:00:00.000Z"
           ]
         },
         {
           "incomplete": false,
-          "instructor": "Erika Perez",
+          "instructor": "Puri Carvajal",
           "sessions": [
-            "2027-01-10T17:00:00.000Z"
+            "2027-01-07T23:30:00.000Z"
           ]
         },
         {
