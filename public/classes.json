@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T08:59:15.226Z",
+  "generatedAt": "2026-12-03T11:32:30.152Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-05T08:59:15.226Z",
+  "horizon": "2027-04-06T11:32:30.152Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -15,13 +15,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/early-pregnancy-prep.jpeg",
       "bookingLink": "https://mybirthly.vhx.tv/checkout/early-pregnancy-preparations-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Anna King",
-          "sessions": [
-            "2026-12-02T23:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Anna King",
@@ -79,10 +72,9 @@
       "bookingLink": "https://mybirthly.vhx.tv/checkout/prenatal-education-bootcamp-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
-          "incomplete": false,
+          "incomplete": true,
           "instructor": "Anne Hoover",
           "sessions": [
-            "2026-12-02T23:30:00.000Z",
             "2026-12-03T23:30:00.000Z"
           ]
         },
@@ -773,13 +765,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/womanbreastfeeding1.webp",
       "bookingLink": null,
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Paula Rosello",
-          "sessions": [
-            "2026-12-02T23:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Paula Rosello",
