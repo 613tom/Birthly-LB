@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T07:54:11.387Z",
+  "generatedAt": "2026-12-04T23:54:27.753Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-07T07:54:11.387Z",
+  "horizon": "2027-04-07T23:54:27.753Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -257,13 +257,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/womanbreastfeeding1.webp",
       "bookingLink": "https://mybirthly.vhx.tv/checkout/breastfeeding-101-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Meagan Curry",
-          "sessions": [
-            "2026-12-04T23:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Samantha Kauffman",
