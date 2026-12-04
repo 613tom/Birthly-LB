@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T11:32:30.152Z",
+  "generatedAt": "2026-12-04T07:54:11.387Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-06T11:32:30.152Z",
+  "horizon": "2027-04-07T07:54:11.387Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -71,13 +71,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/iStock-12011768161.webp",
       "bookingLink": "https://mybirthly.vhx.tv/checkout/prenatal-education-bootcamp-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": true,
-          "instructor": "Anne Hoover",
-          "sessions": [
-            "2026-12-03T23:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Cali Judson",
@@ -394,13 +387,6 @@
           "incomplete": false,
           "instructor": "Jenny Selig",
           "sessions": [
-            "2026-12-03T23:30:00.000Z"
-          ]
-        },
-        {
-          "incomplete": false,
-          "instructor": "Jenny Selig",
-          "sessions": [
             "2026-12-10T23:30:00.000Z"
           ]
         },
@@ -611,13 +597,6 @@
           "incomplete": false,
           "instructor": "Jen Stewart",
           "sessions": [
-            "2026-12-03T13:00:00.000Z"
-          ]
-        },
-        {
-          "incomplete": false,
-          "instructor": "Jen Stewart",
-          "sessions": [
             "2026-12-09T01:00:00.000Z"
           ]
         },
@@ -814,13 +793,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/newborn-care-scaled.jpeg",
       "bookingLink": null,
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Puri Carvajal",
-          "sessions": [
-            "2026-12-03T23:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Erika Perez",
