@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T23:54:27.753Z",
+  "generatedAt": "2026-12-05T17:11:58.037Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-07T23:54:27.753Z",
+  "horizon": "2027-04-08T17:11:58.037Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -72,10 +72,9 @@
       "bookingLink": "https://mybirthly.vhx.tv/checkout/prenatal-education-bootcamp-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
-          "incomplete": false,
+          "incomplete": true,
           "instructor": "Cali Judson",
           "sessions": [
-            "2026-12-05T15:00:00.000Z",
             "2026-12-06T15:00:00.000Z"
           ]
         },
@@ -173,13 +172,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/image-3.jpg",
       "bookingLink": "https://mybirthly.vhx.tv/checkout/coping-and-comfort-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Leigh Kader",
-          "sessions": [
-            "2026-12-05T16:00:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Leigh Kader",
