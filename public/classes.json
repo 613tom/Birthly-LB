@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T17:11:58.037Z",
+  "generatedAt": "2026-12-06T21:51:24.732Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-08T17:11:58.037Z",
+  "horizon": "2027-04-09T21:51:24.732Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -71,13 +71,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/iStock-12011768161.webp",
       "bookingLink": "https://mybirthly.vhx.tv/checkout/prenatal-education-bootcamp-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": true,
-          "instructor": "Cali Judson",
-          "sessions": [
-            "2026-12-06T15:00:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Cali Judson",
@@ -456,13 +449,6 @@
           "incomplete": false,
           "instructor": "Anna King",
           "sessions": [
-            "2026-12-06T21:00:00.000Z"
-          ]
-        },
-        {
-          "incomplete": false,
-          "instructor": "Anna King",
-          "sessions": [
             "2026-12-18T23:30:00.000Z"
           ]
         },
@@ -778,13 +764,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/newborn-care-scaled.jpeg",
       "bookingLink": null,
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Erika Perez",
-          "sessions": [
-            "2026-12-06T17:00:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Puri Carvajal",
