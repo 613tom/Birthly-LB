@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T21:51:24.732Z",
+  "generatedAt": "2026-12-08T04:25:22.506Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-09T21:51:24.732Z",
+  "horizon": "2027-04-11T04:25:22.506Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -244,13 +244,6 @@
       "offerings": [
         {
           "incomplete": false,
-          "instructor": "Samantha Kauffman",
-          "sessions": [
-            "2026-12-07T23:30:00.000Z"
-          ]
-        },
-        {
-          "incomplete": false,
           "instructor": "Alex Strouse",
           "sessions": [
             "2026-12-11T23:30:00.000Z"
@@ -296,13 +289,6 @@
           "instructor": "Alex Strouse",
           "sessions": [
             "2027-01-04T23:30:00.000Z"
-          ]
-        },
-        {
-          "incomplete": false,
-          "instructor": "Samantha Kauffman",
-          "sessions": [
-            "2027-01-06T23:30:00.000Z"
           ]
         },
         {
@@ -386,7 +372,7 @@
           "incomplete": false,
           "instructor": "Jenny Selig",
           "sessions": [
-            "2027-01-04T23:30:00.000Z"
+            "2027-01-06T23:30:00.000Z"
           ]
         },
         {
@@ -401,6 +387,13 @@
           "instructor": "Jenny Selig",
           "sessions": [
             "2027-01-14T23:30:00.000Z"
+          ]
+        },
+        {
+          "incomplete": false,
+          "instructor": "Jenny Selig",
+          "sessions": [
+            "2027-01-19T23:30:00.000Z"
           ]
         },
         {
@@ -422,13 +415,6 @@
           "instructor": "Cali Judson",
           "sessions": [
             "2027-01-26T02:30:00.000Z"
-          ]
-        },
-        {
-          "incomplete": false,
-          "instructor": "Jenny Selig",
-          "sessions": [
-            "2027-01-28T23:30:00.000Z"
           ]
         }
       ]
@@ -494,13 +480,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/PMH.webp",
       "bookingLink": "https://mybirthly.vhx.tv/checkout/perinatal-mental-health-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Gabrielle Hathaway",
-          "sessions": [
-            "2026-12-07T23:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Gabrielle Hathaway",
