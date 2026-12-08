@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T04:25:22.506Z",
+  "generatedAt": "2026-12-08T16:41:12.322Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-11T04:25:22.506Z",
+  "horizon": "2027-04-11T16:41:12.322Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -218,7 +218,7 @@
           "incomplete": false,
           "instructor": "Leigh Kader",
           "sessions": [
-            "2027-01-26T23:30:00.000Z"
+            "2027-01-27T02:30:00.000Z"
           ]
         },
         {
