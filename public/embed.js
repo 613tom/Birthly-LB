@@ -577,8 +577,3 @@
     document.addEventListener("DOMContentLoaded", init);
   } else init();
 })();
-```[cite: 2]
-
-### Quick Tip to Avoid `Unexpected end of input` on GitHub:
-* Use the **Copy code** button in the top-right corner of the code block above rather than dragging your mouse to highlight it—that guarantees the closing `})();` at the bottom isn't missed[cite: 2].
-* Before clicking **Commit changes**, check the very bottom line of the GitHub editor to confirm `})();` is visible[cite: 2].
