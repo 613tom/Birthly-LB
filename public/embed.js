@@ -11,10 +11,12 @@
       spanish: "Español",
       allShort: "All",
       book: "Book this class",
+      pickDate: "Select a highlighted date to see class times",
       noDates: "No dates scheduled right now.",
       loading: "Loading classes…",
       failed: "Class times are unavailable right now.",
       askAbout: "Ask about this class",
+      and: "&",
       weekdays: ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"]
     },
     Spanish: {
@@ -23,10 +25,12 @@
       spanish: "Español",
       allShort: "Todas",
       book: "Reservar esta clase",
+      pickDate: "Selecciona una fecha marcada para ver el horario",
       noDates: "No hay fechas programadas.",
       loading: "Cargando clases…",
       failed: "Los horarios no están disponibles en este momento.",
       askAbout: "Consultar sobre esta clase",
+      and: "y",
       weekdays: ["Do", "Lu", "Ma", "Mi", "Ju", "Vi", "Sá"]
     }
   };
@@ -94,13 +98,19 @@
     ".bec__calday{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-size:12.5px;",
     "border-radius:50%;border:1px solid transparent;background:transparent;color:var(--muted);padding:0;font-family:inherit}",
     ".bec__calday--empty{visibility:hidden}",
-    ".bec__calday--has{color:var(--ink);font-weight:bold;cursor:default}",
+    ".bec__calday--has{color:var(--ink);font-weight:bold;cursor:pointer}",
     ".bec__calday--has:hover{background:#F6F6F6;border-color:var(--rule)}",
+    ".bec__calday--has:focus-visible{outline:2px solid var(--pink-dark);outline-offset:1px}",
+    ".bec__calday--active{background:var(--pink-dark);color:#fff;border-color:var(--pink-dark)}",
+    ".bec__calday--active:hover{background:#8E4F70;color:#fff;border-color:#8E4F70}",
 
-    /* Card Footer (full width) */
-    ".bec__foot{padding:12px 22px;display:flex;align-items:center;justify-content:flex-end;gap:14px;flex-wrap:wrap;background:#FAFAFA;border-top:1px solid var(--rule)}",
+    /* Card Footer (full width): time details left, button right */
+    ".bec__foot{padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#FAFAFA;border-top:1px solid var(--rule)}",
+    ".bec__info{flex:1;min-width:0;font-size:14px;color:var(--ink);line-height:1.45}",
+    ".bec__info--hint{color:var(--muted);font-size:13px}",
+    ".bec__infometa{color:var(--muted);font-size:13px}",
     ".bec__cta{display:inline-block;background:var(--pink-dark);color:#fff;text-decoration:none;",
-    "border-radius:999px;padding:12px 26px;font-size:14px;line-height:1;transition:background .15s ease}",
+    "border-radius:999px;padding:12px 26px;font-size:14px;line-height:1;transition:background .15s ease;flex:none}",
     ".bec__cta:hover{background:#8E4F70;color:#fff}",
     ".bec__cta:focus-visible{outline:2px solid var(--ink);outline-offset:2px}",
     ".bec__cta--quiet{background:#fff;color:var(--pink-dark);border:1px solid var(--pink-dark)}",
@@ -119,6 +129,7 @@
     ".bec__head{flex-direction:column;gap:12px;padding:16px}",
     ".bec__thumb{width:100%;height:140px}",
     ".bec__foot{flex-direction:column;align-items:stretch;padding:14px 16px}",
+    ".bec__info{text-align:center}",
     ".bec__cta{text-align:center}}"
   ].join("");
 
@@ -135,6 +146,12 @@
       year: "numeric",
       month: "2-digit",
       day: "2-digit"
+    }).format(new Date(iso));
+  }
+
+  function fmtDay(iso, tz, locale) {
+    return new Intl.DateTimeFormat(locale, {
+      weekday: "short", month: "short", day: "numeric", timeZone: tz
     }).format(new Date(iso));
   }
 
@@ -196,7 +213,7 @@
     head.appendChild(meta);
     body.appendChild(head);
 
-    /* Session times grouped by day */
+    /* Offerings grouped by day */
     var dayMap = {};
     var allKeys = [];
     course.offerings.forEach(function (o) {
@@ -206,7 +223,7 @@
           dayMap[k] = [];
           allKeys.push(k);
         }
-        dayMap[k].push(sIso);
+        if (dayMap[k].indexOf(o) === -1) dayMap[k].push(o);
       });
     });
     allKeys.sort();
@@ -231,6 +248,7 @@
 
     var viewYear = startYear;
     var viewMonth = startMonth;
+    var selectedDayKey = null;
 
     /* Right: calendar */
     var calWrap = el("div", "bec__calwrap");
@@ -254,27 +272,41 @@
     body.appendChild(calWrap);
     card.appendChild(body);
 
-    /* Footer: booking button */
+    /* Footer: selected date's times (left) + booking button (right) */
+    var foot = el("div", "bec__foot");
+    var info = el("div", "bec__info");
+    info.setAttribute("aria-live", "polite");
+    foot.appendChild(info);
+
     var link = course.bookingLink || opts.fallbackHref;
     var isFallback = !course.bookingLink;
     if (link) {
-      var foot = el("div", "bec__foot");
       var a = el("a", "bec__cta" + (isFallback ? " bec__cta--quiet" : ""),
         isFallback ? copy.askAbout : copy.book);
       a.href = link;
       if (!isFallback) { a.target = "_blank"; a.rel = "noopener"; }
       a.appendChild(el("span", "bec__sr", " — " + course.name));
       foot.appendChild(a);
-      card.appendChild(foot);
     }
+    card.appendChild(foot);
 
-    function timesFor(key) {
-      var seen = [];
-      dayMap[key].forEach(function (sIso) {
-        var t = fmtTime(sIso, tz, copy.locale) + " / " + fmtTime(sIso, PACIFIC_TZ, copy.locale);
-        if (seen.indexOf(t) === -1) seen.push(t);
+    function drawInfo() {
+      info.innerHTML = "";
+      if (!selectedDayKey || !dayMap[selectedDayKey]) {
+        info.className = "bec__info bec__info--hint";
+        info.textContent = allKeys.length ? copy.pickDate : copy.noDates;
+        return;
+      }
+      info.className = "bec__info";
+      dayMap[selectedDayKey].forEach(function (o) {
+        var row = el("div");
+        var days = o.sessions.map(function (s) { return fmtDay(s, tz, copy.locale); });
+        row.appendChild(document.createTextNode(days.join(" " + copy.and + " ")));
+        var first = o.sessions[0];
+        row.appendChild(el("span", "bec__infometa",
+          " · " + fmtTime(first, tz, copy.locale) + " / " + fmtTime(first, PACIFIC_TZ, copy.locale)));
+        info.appendChild(row);
       });
-      return seen.join(" · ");
     }
 
     function drawCalendar() {
@@ -303,11 +335,18 @@
         var key = viewYear + "-" + mm + "-" + dd;
 
         if (dayMap[key]) {
-          var day = el("span", "bec__calday bec__calday--has", String(d));
-          var times = timesFor(key);
-          day.title = times;
-          day.setAttribute("aria-label", d + ": " + times);
-          calGrid.appendChild(day);
+          var dayBtn = el("button", "bec__calday bec__calday--has", String(d));
+          dayBtn.type = "button";
+          if (selectedDayKey === key) dayBtn.classList.add("bec__calday--active");
+          dayBtn.setAttribute("aria-pressed", String(selectedDayKey === key));
+          (function (k) {
+            dayBtn.addEventListener("click", function () {
+              selectedDayKey = (selectedDayKey === k) ? null : k;
+              drawCalendar();
+              drawInfo();
+            });
+          })(key);
+          calGrid.appendChild(dayBtn);
         } else {
           calGrid.appendChild(el("span", "bec__calday", String(d)));
         }
@@ -327,6 +366,7 @@
     });
 
     drawCalendar();
+    drawInfo();
     return card;
   }
 
