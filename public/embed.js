@@ -56,17 +56,17 @@
 
     /* Brand Header */
     ".bec__brand{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;",
-    "padding-bottom:18px;border-bottom:1px solid var(--rule);margin-bottom:18px}",
+    "padding-bottom:14px;border-bottom:1px solid var(--rule);margin-bottom:14px}",
     ".bec__brand img{height:38px;width:auto;display:block}",
     ".bec__x{color:var(--hair);font-size:15px}",
 
     /* Sticky Two-Tier Navigation */
     ".bec__nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,0.97);",
-    "backdrop-filter:blur(4px);padding:10px 0 20px;margin-bottom:20px}",
-    ".bec__filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px;padding:0 0 16px;list-style:none;",
+    "backdrop-filter:blur(4px);padding:8px 0 12px;margin-bottom:14px}",
+    ".bec__filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px;padding:0 0 10px;list-style:none;",
     "border-bottom:1px dashed var(--rule)}",
     ".bec__filter{appearance:none;background:#fff;border:1px solid var(--hair);color:var(--ink);",
-    "border-radius:999px;padding:8px 20px;font:inherit;font-size:14px;cursor:pointer;line-height:1.2;transition:all .15s ease}",
+    "border-radius:999px;padding:7px 18px;font:inherit;font-size:14px;cursor:pointer;line-height:1.2;transition:all .15s ease}",
     ".bec__filter:hover{border-color:var(--pink-dark);color:var(--pink-dark)}",
     ".bec__filter[aria-pressed=true]{background:var(--pink-dark);border-color:var(--pink-dark);color:#fff}",
     ".bec__filter:focus-visible{outline:2px solid var(--pink-dark);outline-offset:2px}",
@@ -75,38 +75,38 @@
     /* Class Quick-Jump Pills */
     ".bec__classnav{display:flex;gap:8px;flex-wrap:wrap;margin:0;padding:0}",
     ".bec__cpill{appearance:none;background:var(--panel);border:1px solid transparent;color:var(--ink);",
-    "border-radius:999px;padding:8px 16px;font:inherit;font-size:13.5px;cursor:pointer;line-height:1.25;transition:all .15s ease}",
+    "border-radius:999px;padding:7px 14px;font:inherit;font-size:13.5px;cursor:pointer;line-height:1.25;transition:all .15s ease}",
     ".bec__cpill:hover{border-color:var(--pink-dark);color:var(--pink-dark);background:#fff}",
     ".bec__cpill[aria-pressed=true]{background:var(--pink-tint);border-color:var(--pink-dark);color:#8E4F70}",
     ".bec__cpill:focus-visible{outline:2px solid var(--pink-dark);outline-offset:2px}",
 
     /* Course Card */
-    ".bec__card{border:1px solid var(--rule);border-radius:12px;overflow:hidden;margin-bottom:20px;background:#fff}",
-    ".bec__head{display:flex;gap:18px;padding:20px 22px;border-bottom:1px solid var(--rule)}",
-    ".bec__thumb{width:128px;height:94px;flex:none;border-radius:8px;object-fit:cover;background:var(--panel)}",
+    ".bec__card{border:1px solid var(--rule);border-radius:12px;overflow:hidden;margin-bottom:16px;background:#fff}",
+    ".bec__head{display:flex;gap:14px;padding:14px 18px;border-bottom:1px solid var(--rule)}",
+    ".bec__thumb{width:96px;height:72px;flex:none;border-radius:8px;object-fit:cover;background:var(--panel)}",
     ".bec__headbody{flex:1;min-width:0}",
-    ".bec__title{font-size:19px;line-height:1.3;margin:0;color:var(--ink);font-weight:400}",
-    ".bec__tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 0}",
-    ".bec__tag{font-size:11.5px;padding:3px 10px;border-radius:999px;background:var(--panel);color:#5A5A5A}",
+    ".bec__title{font-size:18px;line-height:1.3;margin:0;color:var(--ink);font-weight:400}",
+    ".bec__tags{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 0}",
+    ".bec__tag{font-size:11.5px;padding:2px 10px;border-radius:999px;background:var(--panel);color:#5A5A5A}",
     ".bec__tag--lang{background:var(--pink-tint);color:#8E4F70}",
-    ".bec__desc{margin:10px 0 0;font-size:13.5px;color:var(--ink);line-height:1.55}",
-    ".bec__cat{margin:6px 0 0;font-size:12px;color:var(--muted)}",
+    ".bec__desc{margin:6px 0 0;font-size:13px;color:var(--ink);line-height:1.5}",
+    ".bec__cat{margin:4px 0 0;font-size:12px;color:var(--muted)}",
 
-    /* Split Body: Calendar + Compact Dates */
-    ".bec__body{display:grid;grid-template-columns:280px 1fr;background:#fff}",
+    /* Split Body: Compact Dates (left) + Calendar (right) */
+    ".bec__body{display:grid;grid-template-columns:1fr 250px;background:#fff}",
 
-    /* Mini Calendar */
-    ".bec__calwrap{padding:24px;border-right:1px solid var(--rule);background:#FCFAFB;display:flex;flex-direction:column;justify-content:center}",
-    ".bec__calhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}",
-    ".bec__calmonth{font-size:15px;color:var(--ink);letter-spacing:.01em}",
-    ".bec__calnav{display:flex;gap:6px}",
+    /* Mini Calendar (right column) */
+    ".bec__calwrap{padding:14px 16px;border-left:1px solid var(--rule);background:#FCFAFB;display:flex;flex-direction:column;justify-content:center}",
+    ".bec__calhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}",
+    ".bec__calmonth{font-size:14px;color:var(--ink);letter-spacing:.01em}",
+    ".bec__calnav{display:flex;gap:4px}",
     ".bec__calbtn{appearance:none;background:#fff;border:1px solid var(--rule);color:var(--ink);",
-    "width:28px;height:28px;border-radius:6px;font:inherit;font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center}",
+    "width:24px;height:24px;border-radius:6px;font:inherit;font-size:13px;cursor:pointer;display:flex;align-items:center;justify-content:center}",
     ".bec__calbtn:hover:not(:disabled){border-color:var(--pink-dark);color:var(--pink-dark)}",
     ".bec__calbtn:disabled{opacity:.35;cursor:default}",
-    ".bec__calgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}",
-    ".bec__caldow{font-size:12px;color:var(--muted);padding-bottom:8px}",
-    ".bec__calday{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-size:13px;",
+    ".bec__calgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}",
+    ".bec__caldow{font-size:11px;color:var(--muted);padding-bottom:4px}",
+    ".bec__calday{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-size:12px;",
     "border-radius:50%;border:1px solid transparent;background:transparent;color:var(--muted);padding:0;font-family:inherit}",
     ".bec__calday--empty{visibility:hidden}",
     ".bec__calday--has{color:var(--ink);font-weight:bold;cursor:pointer}",
@@ -116,27 +116,28 @@
     /* HIDDEN HINT */
     ".bec__calhint{display:none}",
 
-    /* Compact Dates Panel */
-    ".bec__dateswrap{display:flex;flex-direction:column;justify-content:space-between;padding-top:10px}",
-    ".bec__datestop{padding:0 10px}",
+    /* Compact Dates Panel (left column) */
+    ".bec__dateswrap{padding:4px 0}",
+    ".bec__datestop{padding:0 6px}",
     ".bec__dates{margin:0;padding:0;list-style:none}",
     ".bec__date{display:flex;justify-content:space-between;align-items:center;gap:10px;",
-    "padding:16px 20px;border-bottom:1px solid var(--rule-soft)}",
-    ".bec__dateline{font-size:14px;color:var(--ink);line-height:1.4}",
-    ".bec__datemeta{color:var(--muted);font-size:13px}",
+    "padding:10px 14px;border-bottom:1px solid var(--rule-soft)}",
+    ".bec__date:last-child{border-bottom:0}",
+    ".bec__dateline{font-size:13.5px;color:var(--ink);line-height:1.4}",
+    ".bec__datemeta{color:var(--muted);font-size:12.5px}",
     ".bec__pill{font-size:11px;color:#8E4F70;background:var(--pink-tint);padding:2px 9px;",
     "border-radius:999px;white-space:nowrap;flex:none}",
 
     /* HIDDEN TOGGLE */
     ".bec__more{display:none}",
 
-    /* Card Footer */
-    ".bec__foot{padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#FAFAFA;border-top:1px solid var(--rule)}",
+    /* Card Footer (full width under both columns) */
+    ".bec__foot{padding:10px 18px;display:flex;align-items:center;justify-content:flex-end;gap:14px;flex-wrap:wrap;background:#FAFAFA;border-top:1px solid var(--rule)}",
     /* HIDDEN NOTE */
     ".bec__note{display:none}",
 
     ".bec__cta{display:inline-block;background:var(--pink-dark);color:#fff;text-decoration:none;",
-    "border-radius:999px;padding:12px 26px;font-size:14px;line-height:1;transition:background .15s ease}",
+    "border-radius:999px;padding:10px 22px;font-size:13.5px;line-height:1;transition:background .15s ease}",
     ".bec__cta:hover{background:#8E4F70;color:#fff}",
     ".bec__cta:focus-visible{outline:2px solid var(--ink);outline-offset:2px}",
     ".bec__cta--quiet{background:#fff;color:var(--pink-dark);border:1px solid var(--pink-dark)}",
@@ -147,14 +148,15 @@
     /* Mobile Responsive */
     "@media (max-width:720px){",
     ".bec__body{grid-template-columns:1fr}",
-    ".bec__calwrap{border-right:0;border-bottom:1px solid var(--rule)}",
+    ".bec__calwrap{border-left:0;border-top:1px solid var(--rule)}",
+    ".bec__calhead,.bec__calgrid{width:100%;max-width:260px;margin-left:auto;margin-right:auto}",
     ".bec__classnav{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:8px}",
     ".bec__cpill{white-space:nowrap;flex:none}}",
     "@media (max-width:560px){",
-    ".bec__head{flex-direction:column;gap:12px;padding:16px}",
-    ".bec__thumb{width:100%;height:140px}",
-    ".bec__date{padding:9px 16px}",
-    ".bec__foot{flex-direction:column;align-items:stretch;padding:14px 16px;justify-content:flex-end}",
+    ".bec__head{flex-direction:column;gap:10px;padding:14px}",
+    ".bec__thumb{width:100%;height:120px}",
+    ".bec__date{padding:9px 12px}",
+    ".bec__foot{flex-direction:column;align-items:stretch;padding:12px 14px}",
     ".bec__cta{text-align:center}}"
   ].join("");
 
@@ -214,7 +216,7 @@
     var days = offering.sessions.map(function (s) { return fmtDay(s, tz, copy.locale); });
     line.appendChild(document.createTextNode(days.join(" " + copy.and + " ")));
 
-    // Eastern time / Pacific time (instructor name removed)
+    // Eastern time / Pacific time
     var first = offering.sessions[0];
     var metaText = " · " + fmtTime(first, tz, copy.locale) +
       " / " + fmtTime(first, PACIFIC_TZ, copy.locale);
@@ -304,6 +306,14 @@
 
     var body = el("div", "bec__body");
 
+    // Left column: dates
+    var datesWrap = el("div", "bec__dateswrap");
+    var datesTop = el("div", "bec__datestop");
+    var list = el("ul", "bec__dates");
+    datesTop.appendChild(list);
+    datesWrap.appendChild(datesTop);
+
+    // Right column: calendar
     var calWrap = el("div", "bec__calwrap");
     var calHead = el("div", "bec__calhead");
     var calMonthLabel = el("span", "bec__calmonth");
@@ -323,21 +333,12 @@
     var calGrid = el("div", "bec__calgrid");
     calWrap.appendChild(calGrid);
 
+    body.appendChild(datesWrap);
     body.appendChild(calWrap);
+    card.appendChild(body);
 
-    var datesWrap = el("div", "bec__dateswrap");
-    var datesTop = el("div", "bec__datestop");
-
-    var list = el("ul", "bec__dates");
-    datesTop.appendChild(list);
-
-    datesWrap.appendChild(datesTop);
-
+    // Footer spans the full card width
     var foot = el("div", "bec__foot");
-
-    // Right-align CTA
-    foot.style.justifyContent = "flex-end";
-
     var link = course.bookingLink || opts.fallbackHref;
     var isFallback = !course.bookingLink;
 
@@ -348,10 +349,8 @@
       if (!isFallback) { a.target = "_blank"; a.rel = "noopener"; }
       a.appendChild(el("span", "bec__sr", " — " + course.name));
       foot.appendChild(a);
+      card.appendChild(foot);
     }
-    datesWrap.appendChild(foot);
-    body.appendChild(datesWrap);
-    card.appendChild(body);
 
     function drawCalendar() {
       calMonthLabel.textContent = fmtMonthYear(viewYear, viewMonth, copy.locale);
