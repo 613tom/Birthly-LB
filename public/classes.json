@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T00:07:27.097Z",
+  "generatedAt": "2026-12-11T15:00:31.646Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-14T00:07:27.097Z",
+  "horizon": "2027-04-14T15:00:31.646Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -64,13 +64,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/iStock-12011768161.webp",
       "bookingLink": "https://mybirthly.vhx.tv/checkout/prenatal-education-bootcamp-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": true,
-          "instructor": "Cali Judson",
-          "sessions": [
-            "2026-12-11T02:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Cali Judson",
@@ -369,16 +362,16 @@
         },
         {
           "incomplete": false,
-          "instructor": "Jenny Selig",
+          "instructor": "Cali Judson",
           "sessions": [
-            "2027-01-19T23:30:00.000Z"
+            "2027-01-21T02:30:00.000Z"
           ]
         },
         {
           "incomplete": false,
-          "instructor": "Cali Judson",
+          "instructor": "Jenny Selig",
           "sessions": [
-            "2027-01-21T02:30:00.000Z"
+            "2027-01-21T23:30:00.000Z"
           ]
         },
         {
