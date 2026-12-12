@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T15:00:31.646Z",
+  "generatedAt": "2026-12-12T07:42:39.550Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-14T15:00:31.646Z",
+  "horizon": "2027-04-15T07:42:39.550Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -220,13 +220,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/womanbreastfeeding1.webp",
       "bookingLink": "https://mybirthly.vhx.tv/checkout/breastfeeding-101-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Alex Strouse",
-          "sessions": [
-            "2026-12-11T23:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Meagan Curry",
