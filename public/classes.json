@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T00:04:58.873Z",
+  "generatedAt": "2026-12-14T05:03:29.932Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-16T00:04:58.873Z",
+  "horizon": "2027-04-17T05:03:29.932Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -577,13 +577,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/hero-contact-min-scaled.jpg",
       "bookingLink": null,
       "offerings": [
-        {
-          "incomplete": true,
-          "instructor": "Ana Greene",
-          "sessions": [
-            "2026-12-13T15:00:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Ana Greene",
