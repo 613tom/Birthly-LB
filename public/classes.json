@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T05:03:29.932Z",
+  "generatedAt": "2026-12-16T08:03:06.189Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-17T05:03:29.932Z",
+  "horizon": "2027-04-19T08:03:06.189Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -427,13 +427,6 @@
           "incomplete": false,
           "instructor": "Gabrielle Hathaway",
           "sessions": [
-            "2026-12-15T23:30:00.000Z"
-          ]
-        },
-        {
-          "incomplete": false,
-          "instructor": "Gabrielle Hathaway",
-          "sessions": [
             "2026-12-21T23:30:00.000Z"
           ]
         },
@@ -486,13 +479,6 @@
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/image-14.jpg",
       "bookingLink": "https://mybirthly.vhx.tv/checkout/live-classes-prenatal-yoga/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Jen Stewart",
-          "sessions": [
-            "2026-12-16T01:00:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Jen Stewart",
