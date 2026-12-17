@@ -28,6 +28,7 @@ const COURSE_FIELDS = [
   "Trimester / Category",
   "Booking Link",
   "Image",
+  "Price",
 ];
 
 async function fetchAll(baseId, tableId, viewId, fields) {
@@ -108,7 +109,6 @@ if (unchanged) {
 }
 
 const totalOfferings = payload.courses.reduce((n, c) => n + c.offerings.length, 0);
-console.log(`\nWrote public/classes.json`);
 console.log(`  ${payload.courses.length} course(s), ${totalOfferings} bookable offering(s)`);
 console.log(
   `  skipped — past: ${dropped.past}, status: ${dropped.status}, ` +
@@ -124,7 +124,6 @@ if (dropped.unparsed) {
 if (samples.unlinked.length) {
   console.log(`  class types with no course record: ${samples.unlinked.join(", ")}`);
 }
-
 
 if (warnings.length) {
   console.log("\nWarnings:");
