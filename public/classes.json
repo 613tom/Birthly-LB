@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T20:27:25.368Z",
+  "generatedAt": "2026-12-17T21:28:39.153Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-20T20:27:25.368Z",
+  "horizon": "2027-04-20T21:28:39.153Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -13,7 +13,7 @@
       "topics": "8 key topics",
       "category": "Early Pregnancy",
       "image": "https://www.mybirthly.com/wp-content/uploads/early-pregnancy-prep.jpeg",
-      "price": null,
+      "price": 15,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/early-pregnancy-preparations-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -56,7 +56,7 @@
       "topics": "10 key topics",
       "category": "Second Trimester • Third Trimester",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/iStock-12011768161.webp",
-      "price": null,
+      "price": 150,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/prenatal-education-bootcamp-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -142,7 +142,7 @@
       "topics": "5 key topics",
       "category": "Second Trimester • Third Trimester",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/image-3.jpg",
-      "price": null,
+      "price": 50,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/coping-and-comfort-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -206,7 +206,7 @@
       "topics": "9 key topics",
       "category": "Third Trimester • Breastfeeding • Newborn Care",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/womanbreastfeeding1.webp",
-      "price": null,
+      "price": 70,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/breastfeeding-101-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -291,7 +291,7 @@
       "topics": "8 key topics",
       "category": "Third Trimester • Newborn Care",
       "image": "https://www.mybirthly.com/wp-content/uploads/newborn-care-scaled.jpeg",
-      "price": null,
+      "price": 70,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/newborn-care-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -362,7 +362,7 @@
       "topics": "7 key topics",
       "category": "Third Trimester • Newborn Care",
       "image": "https://www.mybirthly.com/wp-content/uploads/Infant-Safety-Basics-Class-Image-scaled.png",
-      "price": null,
+      "price": 50,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/infant-safety-basics-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -412,7 +412,7 @@
       "topics": "8 key topics",
       "category": "Early Pregnancy • Second Trimester • Third Trimester",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/PMH.webp",
-      "price": null,
+      "price": 50,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/perinatal-mental-health-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -469,7 +469,7 @@
       "topics": "1 focus",
       "category": "All Trimesters + Post Delivery",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/image-14.jpg",
-      "price": null,
+      "price": 9.99,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/live-classes-prenatal-yoga/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -547,7 +547,7 @@
       "topics": "10 temas clave",
       "category": "Segundo trimestre • Tercer trimestre",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/hero-contact-min-scaled.jpg",
-      "price": null,
+      "price": 150,
       "bookingLink": null,
       "offerings": [
         {
@@ -578,7 +578,7 @@
       "topics": "10 temas clave",
       "category": "",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/womanbreastfeeding1.webp",
-      "price": null,
+      "price": 70,
       "bookingLink": null,
       "offerings": [
         {
@@ -621,7 +621,7 @@
       "topics": "9 temas clave",
       "category": "",
       "image": "https://www.mybirthly.com/wp-content/uploads/newborn-care-scaled.jpeg",
-      "price": null,
+      "price": 70,
       "bookingLink": null,
       "offerings": [
         {
