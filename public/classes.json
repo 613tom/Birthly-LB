@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T21:28:39.153Z",
+  "generatedAt": "2026-12-17T23:37:30.250Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-20T21:28:39.153Z",
+  "horizon": "2027-04-20T23:37:30.250Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -294,13 +294,6 @@
       "price": 70,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/newborn-care-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Jenny Selig",
-          "sessions": [
-            "2026-12-17T23:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Jenny Selig",
@@ -624,13 +617,6 @@
       "price": 70,
       "bookingLink": null,
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Puri Carvajal",
-          "sessions": [
-            "2026-12-17T23:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Erika Perez",
