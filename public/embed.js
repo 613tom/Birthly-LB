@@ -1,3 +1,4 @@
+/* Birthly × Little Bellies class schedule embed — v1.5 (adds price pill) */
 (function () {
   "use strict";
 
@@ -16,6 +17,7 @@
       loading: "Loading classes…",
       failed: "Class times are unavailable right now.",
       askAbout: "Ask about this class",
+      free: "Free",
       and: "&",
       weekdays: ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"]
     },
@@ -30,6 +32,7 @@
       loading: "Cargando clases…",
       failed: "Los horarios no están disponibles en este momento.",
       askAbout: "Consultar sobre esta clase",
+      free: "Gratis",
       and: "y",
       weekdays: ["Do", "Lu", "Ma", "Mi", "Ju", "Vi", "Sá"]
     }
@@ -180,6 +183,23 @@
     return str.charAt(0).toUpperCase() + str.slice(1);
   }
 
+  // Price pill: numbers are formatted as currency in the card's language
+  // ($49 / $49.50); text values like "$49" are shown exactly as entered.
+  function fmtPrice(price, currency, copy) {
+    if (Array.isArray(price)) price = price[0]; // Airtable lookup fields come as arrays
+    if (price == null || price === "") return "";
+    var n = typeof price === "number" ? price : Number(String(price).trim());
+    if (isNaN(n)) return String(price).trim();
+    if (n === 0) return copy.free;
+    var whole = n % 1 === 0;
+    return new Intl.NumberFormat(copy.locale, {
+      style: "currency",
+      currency: currency || "USD",
+      minimumFractionDigits: whole ? 0 : 2,
+      maximumFractionDigits: whole ? 0 : 2
+    }).format(n);
+  }
+
   function renderCard(course, tz, opts) {
     var copy = COPY[course.language] || COPY.English;
     var card = el("article", "bec__card");
@@ -203,7 +223,8 @@
     var tags = el("div", "bec__tags");
     tags.appendChild(el("span", "bec__tag bec__tag--lang",
       course.language === "Spanish" ? copy.spanish : copy.english));
-    [course.sessions, course.duration, course.topics].forEach(function (t) {
+    var priceText = fmtPrice(course.price, course.currency, copy);
+    [priceText, course.sessions, course.duration, course.topics].forEach(function (t) {
       if (t) tags.appendChild(el("span", "bec__tag", t));
     });
     meta.appendChild(tags);
