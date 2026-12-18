@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T05:17:34.362Z",
+  "generatedAt": "2026-12-18T21:57:01.509Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-21T05:17:34.362Z",
+  "horizon": "2027-04-21T21:57:01.509Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -79,8 +79,8 @@
           "incomplete": false,
           "instructor": "Anne Hoover",
           "sessions": [
-            "2027-01-06T23:30:00.000Z",
-            "2027-01-07T23:30:00.000Z"
+            "2027-01-07T23:30:00.000Z",
+            "2027-01-08T23:30:00.000Z"
           ]
         },
         {
