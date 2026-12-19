@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T01:16:07.018Z",
+  "generatedAt": "2026-12-19T17:37:01.392Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-22T01:16:07.018Z",
+  "horizon": "2027-04-22T17:37:01.392Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -138,13 +138,6 @@
       "price": 50,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/coping-and-comfort-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Leigh Kader",
-          "sessions": [
-            "2026-12-19T16:00:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Leigh Kader",
