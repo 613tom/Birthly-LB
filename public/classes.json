@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T21:14:55.709Z",
+  "generatedAt": "2026-12-20T20:02:12.078Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-22T21:14:55.709Z",
+  "horizon": "2027-04-23T20:02:12.078Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -582,13 +582,6 @@
       "price": 70,
       "bookingLink": null,
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Erika Perez",
-          "sessions": [
-            "2026-12-20T17:00:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Erika Perez",
