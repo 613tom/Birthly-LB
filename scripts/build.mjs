@@ -29,6 +29,7 @@ const COURSE_FIELDS = [
   "Booking Link",
   "Image",
   "Price",
+  "Discounted price",
 ];
 
 async function fetchAll(baseId, tableId, viewId, fields) {
