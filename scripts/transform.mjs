@@ -21,16 +21,17 @@ function withPromoCode(link, code) {
 }
 
 /**
- * Normalizes the course's Price field for the embed.
- * - Currency/number field (49)            -> 49
+ * Normalizes a Price / Discounted price field for the embed.
+ * - Currency/number/formula field (49)    -> 49
  * - Lookup/rollup field ([49])            -> 49
  * - Text that is just a price ("$49.00")  -> 49
  * - Any other text ("From $49", "Free")   -> kept as-is, shown verbatim
- * - Empty                                 -> null (no price pill shown)
+ * - Empty or a formula error              -> null (nothing shown)
  */
 function normalizePrice(raw) {
   if (Array.isArray(raw)) raw = raw[0];
   if (raw == null) return null;
+  if (typeof raw === "object") return null; // Airtable formula errors arrive as objects
   if (typeof raw === "number") return isFinite(raw) ? raw : null;
   const s = String(raw).trim();
   if (!s) return null;
@@ -205,6 +206,7 @@ export function buildPayload({ courseRecords, eventRecords, config, now = new Da
       image: f["Image"] || "",
       bookingLink: f["Booking Link"] || "",
       price: normalizePrice(f["Price"]),
+      discountedPrice: normalizePrice(f["Discounted price"]),
     });
   }
 
@@ -289,6 +291,7 @@ export function buildPayload({ courseRecords, eventRecords, config, now = new Da
       category: course.category,
       image: course.image,
       price: course.price,
+      discountedPrice: course.discountedPrice,
       bookingLink: bookingLink || null,
       offerings: offerings.map((o) => ({
         incomplete: Boolean(o.incomplete),
