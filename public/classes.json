@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T03:55:13.513Z",
+  "generatedAt": "2026-12-22T23:01:39.124Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-25T03:55:13.513Z",
+  "horizon": "2027-04-25T23:01:39.124Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -14,6 +14,7 @@
       "category": "Early Pregnancy",
       "image": "https://www.mybirthly.com/wp-content/uploads/early-pregnancy-prep.jpeg",
       "price": 15,
+      "discountedPrice": 3,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/early-pregnancy-preparations-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -57,6 +58,7 @@
       "category": "Second Trimester • Third Trimester",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/iStock-12011768161.webp",
       "price": 150,
+      "discountedPrice": 30,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/prenatal-education-bootcamp-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -136,6 +138,7 @@
       "category": "Second Trimester • Third Trimester",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/image-3.jpg",
       "price": 50,
+      "discountedPrice": 10,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/coping-and-comfort-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -186,6 +189,7 @@
       "category": "Third Trimester • Breastfeeding • Newborn Care",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/womanbreastfeeding1.webp",
       "price": 70,
+      "discountedPrice": 14,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/breastfeeding-101-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -257,6 +261,7 @@
       "category": "Third Trimester • Newborn Care",
       "image": "https://www.mybirthly.com/wp-content/uploads/newborn-care-scaled.jpeg",
       "price": 70,
+      "discountedPrice": 14,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/newborn-care-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -321,6 +326,7 @@
       "category": "Third Trimester • Newborn Care",
       "image": "https://www.mybirthly.com/wp-content/uploads/Infant-Safety-Basics-Class-Image-scaled.png",
       "price": 50,
+      "discountedPrice": 10,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/infant-safety-basics-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -357,6 +363,7 @@
       "category": "Early Pregnancy • Second Trimester • Third Trimester",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/PMH.webp",
       "price": 50,
+      "discountedPrice": 10,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/perinatal-mental-health-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -407,6 +414,7 @@
       "category": "All Trimesters + Post Delivery",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/image-14.jpg",
       "price": 9.99,
+      "discountedPrice": 1.9980000000000002,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/live-classes-prenatal-yoga/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
         {
@@ -485,6 +493,7 @@
       "category": "Segundo trimestre • Tercer trimestre",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/hero-contact-min-scaled.jpg",
       "price": 150,
+      "discountedPrice": 30,
       "bookingLink": null,
       "offerings": [
         {
@@ -516,6 +525,7 @@
       "category": "",
       "image": "https://www.mybirthly.com/wp-content/uploads/2025/11/womanbreastfeeding1.webp",
       "price": 70,
+      "discountedPrice": 14,
       "bookingLink": null,
       "offerings": [
         {
@@ -552,6 +562,7 @@
       "category": "",
       "image": "https://www.mybirthly.com/wp-content/uploads/newborn-care-scaled.jpeg",
       "price": 70,
+      "discountedPrice": 14,
       "bookingLink": null,
       "offerings": [
         {
