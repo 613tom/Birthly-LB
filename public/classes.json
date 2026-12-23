@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T00:27:36.802Z",
+  "generatedAt": "2026-12-23T07:13:12.347Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-26T00:27:36.802Z",
+  "horizon": "2027-04-26T07:13:12.347Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -416,13 +416,6 @@
       "discountedPrice": 1.9980000000000002,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/live-classes-prenatal-yoga/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": false,
-          "instructor": "Jen Stewart",
-          "sessions": [
-            "2026-12-23T01:00:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Jen Stewart",
