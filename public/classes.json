@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T07:13:12.347Z",
+  "generatedAt": "2026-12-24T01:26:24.747Z",
   "timezone": "America/New_York",
-  "horizon": "2027-04-26T07:13:12.347Z",
+  "horizon": "2027-04-27T01:26:24.747Z",
   "courses": [
     {
       "code": "EP/EN",
@@ -61,13 +61,6 @@
       "discountedPrice": 30,
       "bookingLink": "https://mybirthly.vhx.tv/checkout/prenatal-education-bootcamp-live-classes/purchase?purchase=1&code=LITTLEBELLIES",
       "offerings": [
-        {
-          "incomplete": true,
-          "instructor": "Anne Hoover",
-          "sessions": [
-            "2026-12-23T23:30:00.000Z"
-          ]
-        },
         {
           "incomplete": false,
           "instructor": "Samantha Kauffman",
